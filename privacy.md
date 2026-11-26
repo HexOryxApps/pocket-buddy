@@ -4,8 +4,8 @@ title: Privacy Policy
 
 # Pocket Buddy — Privacy Policy
 
-**Effective date:** 26 November 2026
-**Developer:** Jamal Bin Ibrahim
+**Effective date:** 26 November 2026  
+**Developer:** Jamal Bin Ibrahim  
 **Contact:** pocketbuddy.support@gmail.com
 
 Pocket Buddy is a personal finance app. It is built so that your money information stays yours.

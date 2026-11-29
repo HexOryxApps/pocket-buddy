@@ -5,14 +5,14 @@ title: Privacy Policy
 # Pocket Buddy Privacy Policy
 
 **Effective date:** 29 November 2026  
-**Developer:** HexOryx Apps  
+**Developer:** Hex Oryx  
 **Contact:** [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com)
 
 Pocket Buddy keeps your financial records on your device and, if you use iCloud sync, in your own private iCloud database. The app has no developer accounts or servers, no advertising, no analytics tools and no tracking. We do not sell your personal data.
 
 ## 1. Who we are and what this policy covers
 
-Pocket Buddy: Money Manager ("Pocket Buddy", "the app") is developed by an independent developer working under the name HexOryx Apps ("we", "us"). This developer is the one listed on the app's App Store page. We are responsible for the limited personal data that reaches us, described in section 3. Contact: [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com).
+Pocket Buddy: Money Manager ("Pocket Buddy", "the app") is developed by an independent developer working under the name Hex Oryx ("we", "us"). This developer is the one listed on the app's App Store page. We are responsible for the limited personal data that reaches us, described in section 3. Contact: [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com).
 
 This policy covers the app on iPhone and iPad, its widgets, our support email and our website. It explains what data is handled, why, who receives it, how long it is kept and what you can do about it.
 
@@ -22,7 +22,7 @@ You type or choose this data yourself. We cannot see it. It is used only to run 
 
 | Data | Required? | Used for |
 | --- | --- | --- |
-| First name and email address | Yes, to create your profile | Identifying your profile in the app |
+| First name and email address | Optional | Identifying your profile in the app |
 | Last name, phone number, country, occupation, date of birth, profile photo | Optional | Completing and personalising your profile; country can suggest a currency |
 | Wallet details, including bank or provider name and last 4 digits | Optional details | Telling your accounts and cards apart |
 | Income, expenses, transfers, repeating records, categories and notes | As you use the app | Records, reports and insights |
@@ -150,7 +150,7 @@ We may update this policy when the app or the law changes. The new version will 
 
 ## 14. Contact us
 
-HexOryx Apps, developer of Pocket Buddy
+Hex Oryx, developer of Pocket Buddy
 
 - Email: [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com)
 - Website: [Pocket Buddy](https://hexoryxapps.github.io/pocket-buddy/)

@@ -4,7 +4,7 @@ title: Support
 
 # Pocket Buddy Support
 
-Questions, problems or feedback? Email [pocketbuddy.support@gmail.com](mailto:pocketbuddy.support@gmail.com) and include your iPhone or iPad model and iOS version.
+Questions, problems or feedback? Email [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com) and include your iPhone or iPad model and iOS version.
 
 **Common questions**
 

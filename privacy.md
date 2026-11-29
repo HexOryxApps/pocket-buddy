@@ -4,15 +4,15 @@ title: Privacy Policy
 
 # Pocket Buddy Privacy Policy
 
-**Effective date:** 26 November 2026  
-**Developer:** HexOryx  
-**Contact:** [pocketbuddy.support@gmail.com](mailto:pocketbuddy.support@gmail.com)
+**Effective date:** 29 November 2026  
+**Developer:** HexOryx Apps  
+**Contact:** [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com)
 
 Pocket Buddy keeps your financial records on your device and, if you use iCloud sync, in your own private iCloud database. The app has no developer accounts or servers, no advertising, no analytics tools and no tracking. We do not sell your personal data.
 
 ## 1. Who we are and what this policy covers
 
-Pocket Buddy: Money Manager ("Pocket Buddy", "the app") is developed by an independent developer working under the name HexOryx ("we", "us"). We are responsible for the limited personal data that reaches us, described in section 3. Contact: [pocketbuddy.support@gmail.com](mailto:pocketbuddy.support@gmail.com).
+Pocket Buddy: Money Manager ("Pocket Buddy", "the app") is developed by an independent developer working under the name HexOryx Apps ("we", "us"). This developer is the one listed on the app's App Store page. We are responsible for the limited personal data that reaches us, described in section 3. Contact: [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com).
 
 This policy covers the app on iPhone and iPad, its widgets, our support email and our website. It explains what data is handled, why, who receives it, how long it is kept and what you can do about it.
 
@@ -136,7 +136,7 @@ Depending on the law that applies, you may ask to:
 - withdraw consent; and
 - complain to a data protection authority.
 
-Email [pocketbuddy.support@gmail.com](mailto:pocketbuddy.support@gmail.com). We will respond within 30 days, or sooner if the law requires. We may need to confirm your identity. We will not treat you unfairly for using your rights. Data held only on your device or in your private iCloud is under your control, and you can view, correct, export or delete it yourself.
+Email [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com). We will respond within 30 days, or sooner if the law requires. We may need to confirm your identity. We will not treat you unfairly for using your rights. Data held only on your device or in your private iCloud is under your control, and you can view, correct, export or delete it yourself.
 
 Please contact us first with any complaint. You may also approach your local authority, such as the UAE Data Office or its successor, your EU or UK supervisory authority, or the Data Protection Board of India where Indian law provides.
 
@@ -150,7 +150,7 @@ We may update this policy when the app or the law changes. The new version will 
 
 ## 14. Contact us
 
-HexOryx, developer of Pocket Buddy
+HexOryx Apps, developer of Pocket Buddy
 
-- Email: [pocketbuddy.support@gmail.com](mailto:pocketbuddy.support@gmail.com)
-- Website: [Pocket Buddy](https://pocketbuddyapp.github.io/pocket-buddy/)
+- Email: [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com)
+- Website: [Pocket Buddy](https://hexoryxapps.github.io/pocket-buddy/)
